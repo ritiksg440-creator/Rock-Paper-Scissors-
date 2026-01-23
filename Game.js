@@ -10,7 +10,7 @@ const genCompChoice=()=>{
 };
 const drawGame=()=>{
   console.log("game was draw");
-  msg.innerText =("Game was draw.Play again!");
+  msg.innerText ="Game was draw.Play again!";
 };
 const showWinner=(username)=>{
   if(username){
@@ -19,7 +19,7 @@ const showWinner=(username)=>{
   }
   else{
     console.log("you lose");
-    msg.innerText="You fucking lose"
+    msg.innerText="You fucking lose";
   }
 };
 const playGame=(userChoice)=>{
