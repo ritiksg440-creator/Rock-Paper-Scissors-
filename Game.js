@@ -32,13 +32,13 @@ const playGame=(userChoice)=>{
   else{
     let userWin=true;
     if(userChoice==="rock"){
-      userWin=userChoice==="paper"?false:true;
+      userWin=compChoice==="paper"?false:true;
     }
     else if(userChoice==="paper"){
-      userWin=userChoice==="scissors"?false:true;
+      userWin=compChoice==="scissors"?false:true;
     }
     else{
-      userWin=userChoice==="rock"?false:true;
+      userWin=compChoice==="rock"?false:true;
     }
     showWinner(userWin);
   }
