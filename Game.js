@@ -5,21 +5,18 @@ const msg=document.querySelector("#msg");
 
 const genCompChoice=()=>{
   const options=["rock","paper","scissors"];
-  const randomIdx=Math.floor.(Math.random()*3);
+  const randomIdx=Math.floor(Math.random()*3);
   return options[randomIdx];
 };
 const drawGame=()=>{
-  console.log("game was draw");
-  msg.innerText ="Game was draw.Play again!";
+  msg.innerText="Game was draw.Play again!";
 };
 const showWinner=(username)=>{
   if(username){
-    console.log("you win");
-    msg.innerText="You fucking win";
+    msg.innerText="You win";
   }
   else{
-    console.log("you lose");
-    msg.innerText="You fucking lose";
+    msg.innerText="You lose";
   }
 };
 const playGame=(userChoice)=>{
@@ -32,10 +29,10 @@ const playGame=(userChoice)=>{
   else{
     let userWin=true;
     if(userChoice==="rock"){
-      userWin=compChoice==="paper"?false:true;
+    userWin=compChoice==="paper"?false :true;
     }
     else if(userChoice==="paper"){
-      userWin=compChoice==="scissors"?false:true;
+    userWin=compChoice==="scissors"?false :true;
     }
     else{
       userWin=compChoice==="rock"?false:true;
@@ -44,8 +41,8 @@ const playGame=(userChoice)=>{
   }
 };
 choices.forEach((choice)=>{
-  choice.addEventListener("click",()=>{
-   const userChoice=choice.getAttribute("id");
-   playGame(userChoice);
-  })
+    choice.addEventListener("click",()=>{
+    const userChoice = choice.getAttribute("id");
+        playGame(userChoice);
+    });
 });
