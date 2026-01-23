@@ -12,6 +12,7 @@ const genCompChoice=()=>{
 };
 const drawGame=()=>{
   msg.innerText="Game was draw.Play again!";
+  msg.style.backgroundColor="#081b31";
 };
 const showWinner=(username)=>{
   if(username){
