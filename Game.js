@@ -14,9 +14,11 @@ const drawGame=()=>{
 const showWinner=(username)=>{
   if(username){
     msg.innerText="You win";
+    msg.style.backgroundColor="green";
   }
   else{
     msg.innerText="You lose";
+    msg.style.backgroundColor="red";
   }
 };
 const playGame=(userChoice)=>{
