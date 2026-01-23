@@ -2,6 +2,8 @@ let userScore=0;
 let compScore=0;
 const choices=document.querySelectorAll(".choice");
 const msg=document.querySelector("#msg");
+const userScorePara=document.querySelector("#user-score");
+const compScorePara=document.querySelector("#comp-score");
 
 const genCompChoice=()=>{
   const options=["rock","paper","scissors"];
@@ -13,10 +15,14 @@ const drawGame=()=>{
 };
 const showWinner=(username)=>{
   if(username){
+    userScore++;
+    userScorePara.innerText=userScore;
     msg.innerText="You win";
     msg.style.backgroundColor="green";
   }
   else{
+    compScore++;
+    compScorePara.innerText=compScore;
     msg.innerText="You lose";
     msg.style.backgroundColor="red";
   }
