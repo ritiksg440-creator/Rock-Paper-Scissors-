@@ -17,13 +17,13 @@ const showWinner=(username)=>{
   if(username){
     userScore++;
     userScorePara.innerText=userScore;
-    msg.innerText="You win";
+    msg.innerText="You fucking win!";
     msg.style.backgroundColor="green";
   }
   else{
     compScore++;
     compScorePara.innerText=compScore;
-    msg.innerText="You lose";
+    msg.innerText="You fucking lose!";
     msg.style.backgroundColor="red";
   }
 };
