@@ -18,33 +18,33 @@ const showWinner=(username)=>{
     msg.innerText="You fucking win";
   }
   else{
-    console.log("you loose");
-    msg.innerText="You fucking loose"
+    console.log("you lose");
+    msg.innerText="You fucking lose"
   }
 };
 const playGame=(userChoice)=>{
   console.log("user choice",userChoice);
-  const compChoice=getCompChoice();
-  console.log("comp choice,",getCompChoice);
+  const compChoice=genCompChoice();
+  console.log("comp choice,",compChoice);
   if(userChoice===compChoice){
     drawGame();
   }
   else{
     let userWin=true;
     if(userChoice==="rock"){
-      userWin=userChoice==="paper"?false;true;
+      userWin=userChoice==="paper"?false:true;
     }
     else if(userChoice==="paper"){
-      userWin=userChoice==="scissors"?false;true;
+      userWin=userChoice==="scissors"?false:true;
     }
     else{
-      userWin=userChoice==="rock"?false;true;
+      userWin=userChoice==="rock"?false:true;
     }
     showWinner(userWin);
   }
 };
 choices.forEach((choice)=>{
-  choices.addEventListener((click),()=>{
+  choice.addEventListener("click",()=>{
    const userChoice=choice.getAttribute("id");
    playGame(userChoice);
   })
