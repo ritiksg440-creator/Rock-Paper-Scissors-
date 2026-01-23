@@ -10,8 +10,8 @@ h1{
   line-height:5rem;
 }
 .choice{
-  height:117px;
-  width:117px;
+  height:115px;
+  width:115px;
   border-radius:50%;
   display:flex;
   justify-content:center;
@@ -22,8 +22,8 @@ h1{
   background-color:#081b31;
 }
 img{
-  height:111px;
-  width:111px;
+  height:100px;
+  width:100px;
   object-fit:cover;
   border-radius:50%;
 }
