@@ -56,3 +56,11 @@ img{
   padding:0.8rem;
   border-radius:2rem;
 }
+#resetBtn{
+ margin-top:3rem;
+  font-size:1.5rem;
+  padding:0.6rem;
+  border-radius:1rem;
+  background-color:#322222;
+  color:white;
+}
