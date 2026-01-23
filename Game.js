@@ -54,3 +54,11 @@ choices.forEach((choice)=>{
         playGame(userChoice);
     });
 });
+const resetBtn = document.querySelector("#resetBtn");
+
+resetBtn.addEventListener("click", () => {
+  userScore = 0;
+  compScore = 0;
+  msg.innerText = "Game Reset! Play Again!";
+  msg.style.backgroundColor = ""; // removes any background color
+});
